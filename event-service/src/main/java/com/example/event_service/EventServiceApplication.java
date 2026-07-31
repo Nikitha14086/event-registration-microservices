@@ -1,13 +1,13 @@
-package com.example.eventservice;
+package com.example.event_service;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class EventserviceApplication {
+public class EventServiceApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(EventserviceApplication.class, args);
+		SpringApplication.run(EventServiceApplication.class, args);
 	}
 
 }
